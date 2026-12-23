@@ -23,32 +23,44 @@
 <meta name="twitter:title" content="hodler2019 · real stories. hard money.">
 <meta name="twitter:description" content="bitcoiner from madagascar since 2019. real stories. hard money.">
 <meta name="twitter:image" content="assets/og_banniere.jpg">
+<link rel="preload" href="assets/fonts/InstrumentSerif-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/InstrumentSans.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<a class="skip" href="#main">skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/mascotte_avatar.jpg" alt="mascotte hodler2019"><span>hodler2019</span></a>
+    <a class="brand" href="#top"><img src="assets/mascotte_avatar.jpg" alt="" width="36" height="36"><span>hodler2019</span></a>
     <nav class="nav" aria-label="sections">
       <a href="#story">story</a>
       <a href="#madagascar">madagascar</a>
       <a href="#discipline">discipline</a>
       <a href="#notes">notes</a>
+      <a class="nav-x" href="https://x.com/Hodler2019" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.9 2H22l-7.2 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.7-8.8L1.5 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.7L7.1 3.9H5.3L17.7 20z"/></svg><span>on x</span><span class="sr">(@hodler2019)</span></a>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="main">
 <div class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true">
+    <picture>
+      <source media="(max-width:820px)" srcset="assets/baobabs_mobile.jpg" width="740" height="456">
+      <img src="assets/baobabs_banniere.jpg" alt="" width="1500" height="456" fetchpriority="high" decoding="async">
+    </picture>
+  </div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <p class="eyebrow">bitcoiner from madagascar since 2019</p>
       <h1>real stories.<span>hard money.</span></h1>
       <p class="hero-sub">honest notes on bitcoin, discipline &amp; surviving every cycle.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#story">read the story <span aria-hidden="true">↓</span></a>
+        <a class="btn btn-ghost" href="https://x.com/Hodler2019" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.9 2H22l-7.2 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.7-8.8L1.5 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.7L7.1 3.9H5.3L17.7 20z"/></svg>@hodler2019 on x <span aria-hidden="true">↗</span></a>
+      </div>
       <div class="tags"><span>bitcoin</span><span>real life</span><span>no hype</span></div>
-    </div>
-    <div class="hero-visual">
-      <img src="assets/baobabs.jpg" alt="baobabs de nuit avec des circuits lumineux, tirés de la bannière x de hodler2019">
     </div>
   </div>
 </div>
@@ -57,44 +69,40 @@
   <div class="wrap">
     <div class="section-head">
       <div class="label"><b>01</b> story</div>
-      <div>
-        <h2>still here<em>.</em></h2>
-      </div>
+      <h2>still here<em>.</em></h2>
     </div>
     <div class="story-grid">
-      <div>
+      <div class="story-text">
         <p class="intro">i'm roussely. i live in madagascar, and i found bitcoin in 2019. around here, the local currency quietly loses purchasing power every year, and most people around me still think bitcoin is a scam.</p>
-        <ul class="timeline">
+        <ol class="timeline">
           <li><b>2019</b><span>started stacking quietly.</span></li>
           <li><b>2020 – 2022</b><span>the covid crash, the 2021 top, the 2022 bear market.</span></li>
           <li><b>terra · ftx · wallet hack</b><span>still here after all of them.</span></li>
           <li><b>today</b><span>same boring spot coins from 2019. still showing up every day.</span></li>
-        </ul>
+        </ol>
       </div>
-      <figure>
-        <div class="frame portrait"><img src="assets/mascotte_portrait.jpg" alt="la mascotte hodler2019, chapeau tressé et sweat à capuche avec le ₿ orange, une tasse à la main"></div>
+      <figure class="story-fig">
+        <div class="frame portrait"><img src="assets/mascotte_portrait.jpg" alt="the hodler2019 mascot, woven hat and hoodie with the orange ₿, holding a cup" width="560" height="700" loading="lazy" decoding="async"></div>
         <figcaption><span>hodler2019</span><span>madagascar</span></figcaption>
       </figure>
     </div>
   </div>
 </section>
 
-<section id="madagascar">
+<section id="madagascar" class="alt">
   <div class="wrap">
     <div class="section-head">
       <div class="label"><b>02</b> madagascar</div>
-      <div>
-        <h2>bitcoin, from madagascar<em>.</em></h2>
-        <p class="lead">what holding bitcoin looks like when the bank, the card and mobile money don't always cooperate.</p>
-      </div>
+      <h2>bitcoin, from madagascar<em>.</em></h2>
+      <p class="lead">what holding bitcoin looks like when the bank, the card and mobile money don't always cooperate.</p>
     </div>
     <div class="index">
-      <div class="item"><span class="n">01</span><h3>the queue at the atm</h3><p>around payday, the 19th of each month, atm queues can last up to 7 days, just for people to withdraw their own salary.</p></div>
-      <div class="item"><span class="n">02</span><h3>when the card is blocked</h3><p>when my card is blocked, i send bitcoin to redotpay, and i pay. starlink has been paid this way.</p></div>
-      <div class="item"><span class="n">03</span><h3>when mobile money is offline</h3><p>mobile money is needed to turn bitcoin into ariary, or ariary into bitcoin. sometimes the cut lasts a whole day. then i wait.</p></div>
-      <div class="item"><span class="n">04</span><h3>when prices rise</h3><p>when the price of rice or fuel goes up, i keep my bitcoin. i still have liquid money to buy more.</p></div>
-      <div class="item"><span class="n">05</span><h3>a backup of my own</h3><p>when mobile money or the local internet goes down, starlink and bitcoin stay available.</p></div>
-      <div class="item"><span class="n">06</span><h3>the stereotype</h3><p>some people on x still can't believe there are bitcoiners and starlink in madagascar.</p></div>
+      <div class="item"><span class="n">01</span><div><h3>the queue at the atm</h3><p>around payday, the 19th of each month, atm queues can last up to 7 days, just for people to withdraw their own salary.</p></div></div>
+      <div class="item"><span class="n">02</span><div><h3>when the card is blocked</h3><p>when my card is blocked, i send bitcoin to redotpay, and i pay. starlink has been paid this way.</p></div></div>
+      <div class="item"><span class="n">03</span><div><h3>when mobile money is offline</h3><p>mobile money is needed to turn bitcoin into ariary, or ariary into bitcoin. sometimes the cut lasts a whole day. then i wait.</p></div></div>
+      <div class="item"><span class="n">04</span><div><h3>when prices rise</h3><p>when the price of rice or fuel goes up, i keep my bitcoin. i still have liquid money to buy more.</p></div></div>
+      <div class="item"><span class="n">05</span><div><h3>a backup of my own</h3><p>when mobile money or the local internet goes down, starlink and bitcoin stay available.</p></div></div>
+      <div class="item"><span class="n">06</span><div><h3>the stereotype</h3><p>some people on x still can't believe there are bitcoiners and starlink in madagascar.</p></div></div>
     </div>
     <div class="split">
       <div>
@@ -108,7 +116,7 @@
         </ol>
       </div>
       <figure>
-        <div class="frame portrait"><img src="assets/starlink_portrait.jpg" alt="l'antenne starlink de rousse au bord du toit de sa maison"></div>
+        <div class="frame portrait"><img src="assets/starlink_v3.jpg" alt="my starlink dish at the edge of my roof" width="900" height="1124" loading="lazy" decoding="async"></div>
         <figcaption><span>my starlink, on the roof.</span><span>madagascar, 2026</span></figcaption>
       </figure>
     </div>
@@ -119,10 +127,8 @@
   <div class="wrap">
     <div class="section-head">
       <div class="label"><b>03</b> discipline</div>
-      <div>
-        <h2>stay calm<em>.</em></h2>
-        <p class="lead">the habits that keep me steady when the market gets hard and people start doubting.</p>
-      </div>
+      <h2>stay calm<em>.</em></h2>
+      <p class="lead">the habits that keep me steady when the market gets hard and people start doubting.</p>
     </div>
     <div class="discipline-grid">
       <div class="habits">
@@ -141,28 +147,29 @@
   </div>
 </section>
 
-<section id="notes">
+<section id="notes" class="alt">
   <div class="wrap">
     <div class="section-head">
       <div class="label"><b>04</b> notes</div>
-      <div>
-        <h2>notes from the feed<em>.</em></h2>
-        <p class="lead">a few recent posts.</p>
-      </div>
+      <h2>notes from the feed<em>.</em></h2>
+      <p class="lead">a few recent posts.</p>
     </div>
     <div class="notes">
       <article class="note">
-        <div class="note-head"><img src="assets/mascotte_avatar.jpg" alt=""><div><b>hodler2019</b><small>@hodler2019</small></div></div>
+        <div class="note-head"><img src="assets/mascotte_avatar.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"><div><b>hodler2019</b><small>@hodler2019</small></div></div>
         <p>gm from madagascar.<br><br>another headline says bitcoin is finished.<br><br>i've been holding since 2019. the headlines keep changing. the blocks still come every ten minutes.</p>
       </article>
       <article class="note">
-        <div class="note-head"><img src="assets/mascotte_avatar.jpg" alt=""><div><b>hodler2019</b><small>@hodler2019</small></div></div>
+        <div class="note-head"><img src="assets/mascotte_avatar.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"><div><b>hodler2019</b><small>@hodler2019</small></div></div>
         <p>when my card is blocked in madagascar, i don't sit and negotiate with the bank.<br><br>i send bitcoin to redotpay, and i pay.<br><br>some days the problem is mobile money. then bitcoin cannot become ariary.<br><br>that day, my strategy is extremely sophisticated. i wait.</p>
       </article>
       <article class="note">
-        <div class="note-head"><img src="assets/mascotte_avatar.jpg" alt=""><div><b>hodler2019</b><small>@hodler2019</small></div></div>
+        <div class="note-head"><img src="assets/mascotte_avatar.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"><div><b>hodler2019</b><small>@hodler2019</small></div></div>
         <p>buy a little. don't check the price. stay calm.<br>that's how i've been getting slightly less poor since 2019.</p>
       </article>
+    </div>
+    <div class="notes-foot">
+      <a class="btn btn-ghost" href="https://x.com/Hodler2019" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.9 2H22l-7.2 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.7-8.8L1.5 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.7L7.1 3.9H5.3L17.7 20z"/></svg>follow @hodler2019 on x <span aria-hidden="true">↗</span></a>
     </div>
   </div>
 </section>
@@ -171,12 +178,33 @@
 <footer>
   <div class="wrap">
     <div class="foot">
-      <a class="brand" href="#top"><img src="assets/mascotte_avatar.jpg" alt=""><span>hodler2019</span></a>
+      <a class="brand" href="#top"><img src="assets/mascotte_avatar.jpg" alt="" width="32" height="32" loading="lazy" decoding="async"><span>hodler2019</span></a>
       <div class="foot-tags">bitcoin · real life · no hype</div>
-      <div class="foot-right">@hodler2019 · madagascar</div>
+      <div class="foot-right"><a class="x-link" href="https://x.com/Hodler2019" target="_blank" rel="noopener">@hodler2019 <span aria-hidden="true">↗</span></a> · madagascar</div>
     </div>
     <div class="foot-note"><span>nfa.</span></div>
   </div>
 </footer>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.nav a[href^="#"]'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  if(!('IntersectionObserver' in window)) return;
+  var visible={};
+  function update(){
+    var hero=document.getElementById('top');
+    var inHero=hero && hero.getBoundingClientRect().bottom>window.innerHeight*0.5;
+    var current=null;
+    secs.forEach(function(s,i){ if(s && visible[i]) current=i; });
+    links.forEach(function(a,i){ if(!inHero && i===current) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current'); });
+  }
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){ var i=secs.indexOf(e.target); if(i>-1) visible[i]=e.isIntersecting; });
+    update();
+  },{rootMargin:'-40% 0px -55% 0px'});
+  secs.forEach(function(s){ if(s) io.observe(s); });
+  window.addEventListener('scroll',update,{passive:true});
+})();
+</script>
 </body>
 </html>
