@@ -235,6 +235,8 @@
       <h2>articles, from x<em>.</em></h2>
       <p class="lead">the long stories i wrote on x, in full.</p>
     </div>
+    <details class="proof articles-fold" id="articles-fold">
+    <summary>show my articles</summary>
     <div class="articles">
       <article class="acard">
         <a class="acard-cover" href="articles/i-felt-rich-at-the-2021-top.html" tabindex="-1" aria-hidden="true"><img src="assets/articles/HZ-GcGGXQAAxolD.jpg" alt="" width="1280" height="512" loading="lazy" decoding="async"></a>
@@ -282,6 +284,7 @@
         </div>
       </article>
     </div>
+    </details>
   </div>
 </section>
 <section id="ai">
@@ -370,6 +373,22 @@ document.querySelectorAll('.item,.habit,.note,.steps li,.ramps figure,.buys figu
       catch(e){ done(false); }
     }
   });
+})();
+</script>
+<script>
+(function(){
+  var d=document.getElementById('articles-fold');
+  if(!d) return;
+  var s=d.querySelector('summary');
+  function label(){ s.textContent = d.open ? 'hide my articles' : 'show my articles'; }
+  d.addEventListener('toggle', label);
+  function fromHash(){ if(location.hash==='#articles'){ d.open=true; label(); } }
+  fromHash();
+  window.addEventListener('hashchange', fromHash);
+  document.querySelectorAll('a[href="#articles"]').forEach(function(a){
+    a.addEventListener('click', function(){ d.open=true; label(); });
+  });
+  label();
 })();
 </script>
 </body>

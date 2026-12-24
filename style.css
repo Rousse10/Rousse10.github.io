@@ -406,3 +406,6 @@ h1 span{text-shadow:none}
   .donate-card{margin-left:0;grid-template-columns:1fr;gap:28px;padding:32px 22px}
   .donate-qr{justify-self:start;width:200px}
 }
+
+/* added: articles folded like buy history */
+.articles-fold summary{font-family:var(--mono);font-size:15px}
