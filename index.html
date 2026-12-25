@@ -303,27 +303,6 @@
 </section>
 </main>
 
-<section id="donate" class="donate">
-  <div class="wrap">
-    <div class="donate-card">
-      <div class="donate-text">
-        <div class="label">donate</div>
-        <h2>support with bitcoin<em>.</em></h2>
-        <p class="lead">if my stories help you, you can send a bitcoin donation to this address. on-chain only.</p>
-        <div class="donate-addr"><code id="btc-addr">bc1qct3xmsuwhn0ha2w3flrmrtpazc0awpqlqzqr3z</code></div>
-        <div class="donate-actions">
-          <button type="button" class="btn btn-ghost" id="copy-btc">copy address</button>
-          <a class="btn btn-ghost" href="bitcoin:bc1qct3xmsuwhn0ha2w3flrmrtpazc0awpqlqzqr3z">open in wallet <span aria-hidden="true">↗</span></a>
-        </div>
-        <p class="donate-status" id="copy-status" aria-live="polite"></p>
-      </div>
-      <figure class="donate-qr">
-        <img src="assets/don_btc_qr.png" alt="qr code of my bitcoin donation address" width="420" height="420" loading="lazy" decoding="async">
-        <figcaption><span>scan to donate</span><span>btc · on-chain</span></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
 <footer>
   <div class="wrap">
     <div class="foot">
@@ -358,22 +337,6 @@
 <script>
 if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}})});
 document.querySelectorAll('.item,.habit,.note,.steps li,.ramps figure,.buys figure').forEach(function(el){el.classList.add('reveal');o.observe(el)})}
-</script>
-<script>
-(function(){
-  var b=document.getElementById('copy-btc'), s=document.getElementById('copy-status');
-  if(!b) return;
-  b.addEventListener('click', function(){
-    var txt=document.getElementById('btc-addr').textContent.trim();
-    function done(ok){ s.textContent = ok ? 'address copied.' : 'select the address and copy it.'; setTimeout(function(){ s.textContent=''; }, 2500); }
-    if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(txt).then(function(){done(true)}, function(){fallback()}); }
-    else fallback();
-    function fallback(){
-      try{ var r=document.createRange(); r.selectNodeContents(document.getElementById('btc-addr')); var sel=window.getSelection(); sel.removeAllRanges(); sel.addRange(r); done(document.execCommand('copy')); }
-      catch(e){ done(false); }
-    }
-  });
-})();
 </script>
 <script>
 (function(){
