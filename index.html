@@ -8,7 +8,7 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#050c1c">
+<meta name="theme-color" content="#050505">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="hodler2019">
 <meta property="og:title" content="hodler2019 · real stories. hard money.">
@@ -26,278 +26,173 @@
 <link rel="preload" href="assets/fonts/InstrumentSerif-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="assets/fonts/InstrumentSans.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
-<script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
+<body data-home>
 <a class="skip" href="#main">skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/mascotte_avatar.jpg" alt="" width="36" height="36"><span>hodler2019</span></a>
-    <nav class="nav" aria-label="sections">
-      <a href="#story">story</a>
-      <a href="#madagascar">madagascar</a>
-      <a href="#discipline">discipline</a>
-      <a href="#notes">notes</a>
-      <a href="#articles">articles</a>
-      <a href="#ai">ai</a>
+    <a class="brand" href="./"><img src="assets/mascotte_avatar.jpg" alt="" width="34" height="34"><span>hodler2019</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="open menu"><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="pages">
+      <a href="./" aria-current="page">home</a>
+      <a href="madagascar/">madagascar</a>
+      <a href="stack/">stack</a>
+      <a href="articles/">articles</a>
       <a class="nav-x" href="https://x.com/Hodler2019" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.9 2H22l-7.2 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.7-8.8L1.5 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.7L7.1 3.9H5.3L17.7 20z"/></svg><span>on x</span><span class="sr">(@hodler2019)</span></a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-<div class="hero" id="top">
-  <div class="hero-bg" aria-hidden="true">
-    <picture>
-      <source media="(max-width:820px)" srcset="assets/baobabs_mobile.jpg" width="740" height="456">
-      <img src="assets/baobabs_banniere.jpg" alt="" width="1500" height="456" fetchpriority="high" decoding="async">
-    </picture>
-  </div>
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow">bitcoiner from madagascar since 2019</p>
-      <h1>real stories.<span>hard money.</span></h1>
-      <p class="hero-sub">honest notes on bitcoin, discipline &amp; surviving every cycle.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#story">read the story <span aria-hidden="true">↓</span></a>
-        <a class="btn btn-ghost" href="https://x.com/Hodler2019" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.9 2H22l-7.2 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.7-8.8L1.5 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.7L7.1 3.9H5.3L17.7 20z"/></svg>@hodler2019 on x <span aria-hidden="true">↗</span></a>
-      </div>
-      <a class="atm" href="#madagascar"><strong>7 days</strong><span>how long atm queues can last around payday, just to withdraw a salary.</span></a>
-      <div class="tags"><span>bitcoin</span><span>real life</span><span>no hype</span></div>
-    </div>
-  </div>
-</div>
-
-<section id="story">
+<section class="hero" id="top">
   <div class="wrap">
-    <div class="section-head">
-      <div class="label"><b>01</b> story</div>
-      <h2>still here<em>.</em></h2>
-    </div>
-    <div class="story-grid">
-      <div class="story-text">
-        <p class="intro">i live in madagascar, and i found bitcoin in 2019. around here, the local currency quietly loses purchasing power every year, and most people around me still think bitcoin is a scam.</p>
-        <ol class="timeline">
-          <li><b>2019</b><span>started stacking quietly.</span></li>
-          <li><b>2020 – 2022</b><span>the covid crash, the 2021 top, the 2022 bear market.</span></li>
-          <li><b>terra · ftx · wallet hack</b><span>still here after all of them.</span></li>
-          <li><b>today</b><span>same boring spot coins from 2019. still showing up every day.</span></li>
-        </ol>
+    <div class="hero-grid">
+      <div>
+        <p class="kicker">bitcoiner from madagascar since 2019</p>
+        <h1>real stories.<span>hard money.</span></h1>
+        <p class="hero-sub">spot bitcoin, local friction, and the boring habits that kept me here. nothing for sale.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://x.com/Hodler2019" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.9 2H22l-7.2 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.7-8.8L1.5 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.7L7.1 3.9H5.3L17.7 20z"/></svg>@hodler2019 on x</a>
+          <a class="btn btn-ghost" href="#rulebook">the rulebook</a>
+        </div>
       </div>
-      <figure class="story-fig">
-        <div class="frame portrait"><img src="assets/mascotte_portrait.jpg" alt="the hodler2019 mascot, woven hat and hoodie with the orange ₿, holding a cup" width="560" height="700" loading="lazy" decoding="async"></div>
+      <figure class="hero-card">
+        <img src="assets/mascotte_portrait.jpg" alt="the hodler2019 mascot, woven hat and hoodie with the orange ₿, holding a cup" width="560" height="700" decoding="async">
         <figcaption><span>hodler2019</span><span>madagascar</span></figcaption>
       </figure>
     </div>
+    <div class="metrics" aria-label="key facts">
+      <div class="metric"><b>since 2019</b><span>spot, still here</span></div>
+      <div class="metric"><b>5 steps to buy</b><span>cash to own wallet</span></div>
+      <div class="metric"><b>7-day atm queues</b><span>around payday, the 19th</span></div>
+      <div class="metric"><b>100% spot</b><span>no leverage</span></div>
+    </div>
   </div>
 </section>
 
-<section id="madagascar" class="alt">
+<section class="section" id="rulebook">
   <div class="wrap">
     <div class="section-head">
-      <div class="label"><b>02</b> madagascar</div>
-      <h2>bitcoin, from madagascar<em>.</em></h2>
-      <p class="lead">what holding bitcoin looks like when the bank, the card and mobile money don't always cooperate.</p>
+      <p class="kicker">rules</p>
+      <h2>the whole rulebook, <em>on one screen.</em></h2>
+      <p class="lead">the boring version. no fine print, no surprise product at the end.</p>
     </div>
-    <div class="index">
-      <div class="item"><span class="n">01</span><div><h3>the queue at the atm</h3><p>around payday, the 19th of each month, atm queues can last up to 7 days, just for people to withdraw their own salary.</p></div></div>
-      <div class="item"><span class="n">02</span><div><h3>when the card is blocked</h3><p>when my card is blocked, i send bitcoin to redotpay, and i pay. starlink has been paid this way.</p></div></div>
-      <div class="item"><span class="n">03</span><div><h3>when mobile money is offline</h3><p>mobile money is needed to turn bitcoin into ariary, or ariary into bitcoin. sometimes the cut lasts a whole day. then i wait.</p></div></div>
-      <div class="item"><span class="n">04</span><div><h3>when prices rise</h3><p>when the price of rice or fuel goes up, i keep my bitcoin. i still have liquid money to buy more.</p></div></div>
-      <div class="item"><span class="n">05</span><div><h3>the stereotype</h3><p>some people on x still can't believe there are bitcoiners and starlink in madagascar.</p></div></div>
+    <div class="rulebook">
+      <div class="rules">
+        <div class="rule"><span class="label">holding</span><b>spot</b><p>since 2019. same idea, quieter each year.</p></div>
+        <div class="rule"><span class="label">buy path</span><b>5 steps</b><p>cash, mobile money, local ramp, exchange, own wallet.</p></div>
+        <div class="rule"><span class="label">charts</span><b>m / w / d</b><p>monthly and weekly for direction. daily for entries.</p></div>
+        <div class="rule"><span class="label">leverage</span><b>zero</b><p>after a margin call, borrowed coins are done.</p></div>
+        <div class="rule"><span class="label">wallet</span><b>own keys</b><p>after a 2022 hack, security is not optional.</p></div>
+        <div class="rule"><span class="label">bot</span><b>cli spot</b><p>pure command line. it buys without me clicking.</p></div>
+        <div class="rule"><span class="label">hype</span><b>none</b><p>headlines change. the blocks still come.</p></div>
+        <div class="rule"><span class="label">for sale</span><b>nothing</b><p>no course. no signals. no paid group.</p></div>
+      </div>
     </div>
-    <div class="split">
+  </div>
+</section>
+
+<section class="section" id="talk">
+  <div class="wrap">
+    <div class="talk">
       <div>
-        <h3>buying bitcoin here is not two taps in a bank app.</h3>
-        <ol class="steps">
-          <li>cash goes into mobile money</li>
-          <li>then a local platform, or p2p</li>
-          <li>ariary becomes usdt</li>
-          <li>usdt goes to an exchange, to buy bitcoin</li>
-          <li>bitcoin goes to my own wallet</li>
-        </ol>
+        <p class="kicker">straight talk</p>
+        <h2>the expensive lessons, kept short.</h2>
+        <p>i felt rich at the 2021 top. then 2022 arrived and sent the bill.</p>
+        <p>my wallet was hacked that same bear market. later, a margin call took a borrowed stack. the 2019 spot coins stayed. the shortcuts did not.</p>
+        <p>i keep it boring because the exciting versions already cost me. buy a little. hold spot. close the screen.</p>
       </div>
-      <figure>
-        <div class="frame portrait"><img src="assets/starlink_v3.jpg" alt="my starlink dish at the edge of my roof" width="900" height="1124" loading="lazy" decoding="async"></div>
-        <figcaption><span>my starlink, on the roof.</span><span>madagascar, 2026</span></figcaption>
-      </figure>
-    </div>
-
-    <div class="ramps" id="ariary-crypto">
-      <div class="ramps-head">
-        <h3>ariary to crypto, and crypto to ariary.</h3>
-        <p>on reynard pay and mvx trade, ariary can become crypto, and crypto can become ariary.</p>
-      </div>
-      <div class="ramps-shots">
-        <figure>
-          <div class="frame shot"><a href="assets/captures/reynard_pay.webp" target="_blank" rel="noopener" aria-label="open full size"><img src="assets/captures/reynard_pay.webp" alt="reynard pay home screen: deposit, withdraw, send, convert, and usdt offers" width="1440" height="993" loading="lazy" decoding="async"></a></div>
-          <figcaption><span>reynard pay</span><span>deposit · withdraw · convert</span></figcaption>
-          <a class="btn btn-ghost app-dl" href="https://relais-reynard-pay.onrender.com/dl/mg.reynard.pay.apk?i=63897Y" rel="noopener">download reynard pay app <span aria-hidden="true">↓</span></a>
-        </figure>
-        <figure>
-          <div class="frame shot"><a href="assets/captures/mvx_trade_accueil.webp" target="_blank" rel="noopener" aria-label="open full size"><img src="assets/captures/mvx_trade_accueil.webp" alt="mvx trade home screen: spot mdc / mga, and faq about ariary deposits and turning ariary into usdt" width="1440" height="863" loading="lazy" decoding="async"></a></div>
-          <figcaption><span>mvx trade</span><span>spot mdc / mga</span></figcaption>
-          <a class="btn btn-ghost app-dl" href="https://mvxtrade.net/download/MVXTradePro.apk" rel="noopener">download mvx trade app <span aria-hidden="true">↓</span></a>
-        </figure>
-        <figure>
-          <div class="frame shot"><a href="assets/captures/mvx_trade_swap.webp" target="_blank" rel="noopener" aria-label="open full size"><img src="assets/captures/mvx_trade_swap.webp" alt="mvx trade swap screen: you pay in mga, you receive usdt" width="1440" height="1012" loading="lazy" decoding="async"></a></div>
-          <figcaption><span>mvx trade</span><span>swap mga · usdt</span></figcaption>
-          <a class="btn btn-ghost app-dl" href="https://mvxtrade.net/download/MVXTradePro.apk" rel="noopener">download mvx trade app <span aria-hidden="true">↓</span></a>
-        </figure>
-      </div>
+      <aside class="talk-note">
+        <strong>straight talk</strong>
+        <p>a red candle is not a personality test. if the plan needs leverage, a course, or a stranger on x to work, it is not my plan.</p>
+      </aside>
     </div>
   </div>
 </section>
 
-<section id="discipline">
+<section class="section" id="ecosystem">
   <div class="wrap">
     <div class="section-head">
-      <div class="label"><b>03</b> discipline</div>
-      <h2>stay calm<em>.</em></h2>
-      <p class="lead">the habits that keep me steady when the market gets hard and people start doubting.</p>
+      <p class="kicker">pages</p>
+      <h2>the rest of the site, <em>split cleanly.</em></h2>
+      <p class="lead">madagascar, the stack, and the long articles. one page each.</p>
     </div>
-    <div class="discipline-grid">
-      <div class="habits">
-        <div class="habit"><span class="n">01</span><div><h3>a small share, regularly</h3><p>a small share of the regular paycheck goes into spot bitcoin. extra income is split between spot bitcoin and real life.</p></div></div>
-        <div class="habit"><span class="n">02</span><div><h3>charts, patiently</h3><p>monthly and weekly charts for direction, daily for entries. my biggest mistake in 2021–2022 was cutting good positions too early.</p></div></div>
-        <div class="habit"><span class="n">03</span><div><h3>after the wallet hack</h3><p>i take the security of my wallet far more seriously now.</p></div></div>
-      </div>
-      <div class="quote-panel">
-        <blockquote>stay calm,<br>stay strong,<br><em>you'll get there.</em></blockquote>
-        <div class="quote-foot">
-          <p>what i tell myself when everyone doubts.</p>
-          <p>every morning at 6am, pure local malagasy coffee. when i need to reset, the sea.</p>
+    <div class="eco">
+      <a class="featured" href="madagascar/">
+        <div>
+          <h3>madagascar</h3>
+          <p>atm queues on the 19th, blocked cards, mobile money cuts, starlink on the roof, and the 5-step path from ariary to a wallet i control.</p>
         </div>
-      </div>
-    </div>
-
-    <div class="buys" id="buys">
-      <div class="ramps-head">
-        <h3>my bitcoin buys, over the years.</h3>
-        <p>a little, regularly, for years. some of my buy history, from 2022 to 2026. amounts hidden.</p>
-      </div>
-      <details class="proof"><summary>show my buy history</summary><div class="buys-grid">
-        <figure>
-          <div class="frame shot"><a href="assets/captures/historique_achats_2022_2025.webp" target="_blank" rel="noopener" aria-label="open full size"><img src="assets/captures/historique_achats_2022_2025.webp" alt="my bitcoin buy history, 2022 to 2025" width="1600" height="2000" loading="lazy" decoding="async"></a></div>
-          <figcaption><span>buy history</span><span>2022 – 2025</span></figcaption>
-        </figure>
-        <figure>
-          <div class="frame shot"><a href="assets/captures/historique_wallet_floute.webp" target="_blank" rel="noopener" aria-label="open full size"><img src="assets/captures/historique_wallet_floute.webp" alt="my wallet history, amounts blurred" width="1440" height="3120" loading="lazy" decoding="async"></a></div>
-          <figcaption><span>wallet history</span><span>2026</span></figcaption>
-        </figure>
-        <figure>
-          <div class="frame shot"><a href="assets/captures/historique_2026-12-23.webp" target="_blank" rel="noopener" aria-label="open full size"><img src="assets/captures/historique_2026-12-23.webp" alt="on-chain transaction of my bitcoin buy, december 2026" width="1600" height="2071" loading="lazy" decoding="async"></a></div>
-          <figcaption><span>a buy, on-chain</span><span>dec 2026</span></figcaption>
-        </figure>
-        <figure class="wide">
-          <div class="frame shot"><a href="assets/captures/historique_achats_2022_2026.webp" target="_blank" rel="noopener" aria-label="open full size"><img src="assets/captures/historique_achats_2022_2026.webp" alt="my bitcoin order history, 2022 to 2026" width="1600" height="881" loading="lazy" decoding="async"></a></div>
-          <figcaption><span>order history</span><span>2022 – 2026</span></figcaption>
-        </figure>
-        <figure>
-          <div class="frame shot"><a href="assets/captures/historique_achats_2026-12-03.webp" target="_blank" rel="noopener" aria-label="open full size"><img src="assets/captures/historique_achats_2026-12-03.webp" alt="my bitcoin buys on 3 december 2026" width="1439" height="1478" loading="lazy" decoding="async"></a></div>
-          <figcaption><span>bitcoin buys</span><span>3 dec 2026</span></figcaption>
-        </figure>
-      </div></details>
+        <span class="more">open madagascar →</span>
+      </a>
+      <a href="stack/">
+        <div>
+          <h3>stack &amp; proof</h3>
+          <p>stay calm, the cli spot bot, and the masked buy history from 2022 to 2026.</p>
+        </div>
+        <span class="more">open stack →</span>
+      </a>
+      <a href="articles/">
+        <div>
+          <h3>articles</h3>
+          <p>the five long stories from x, kept in full.</p>
+        </div>
+        <span class="more">open articles →</span>
+      </a>
     </div>
   </div>
 </section>
 
-<section id="notes" class="alt">
+<section class="section" id="notes">
   <div class="wrap">
     <div class="section-head">
-      <div class="label"><b>04</b> notes</div>
+      <p class="kicker">feed</p>
       <h2>notes from the feed<em>.</em></h2>
-      <p class="lead">a few recent posts.</p>
+      <p class="lead">a few recent posts. the rest lives on x.</p>
     </div>
     <div class="notes">
       <article class="note">
-        <div class="note-head"><img src="assets/mascotte_avatar.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"><div><b>hodler2019</b><small>@hodler2019</small></div></div>
-        <p>gm from madagascar.<br><br>another headline says bitcoin is finished.<br><br>i've been holding since 2019. the headlines keep changing. the blocks still come every ten minutes.</p>
+        <div class="note-head"><img src="assets/mascotte_avatar.jpg" alt="" width="34" height="34" loading="lazy" decoding="async"><div><b>hodler2019</b><small>@hodler2019</small></div></div>
+        <p>gm from madagascar. another headline says bitcoin is finished. i've been holding since 2019. the headlines keep changing. the blocks still come every ten minutes.</p>
       </article>
       <article class="note">
-        <div class="note-head"><img src="assets/mascotte_avatar.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"><div><b>hodler2019</b><small>@hodler2019</small></div></div>
-        <p>when my card is blocked in madagascar, i don't sit and negotiate with the bank.<br><br>i send bitcoin to redotpay, and i pay.<br><br>some days the problem is mobile money. then bitcoin cannot become ariary.<br><br>that day, my strategy is extremely sophisticated. i wait.</p>
+        <div class="note-head"><img src="assets/mascotte_avatar.jpg" alt="" width="34" height="34" loading="lazy" decoding="async"><div><b>hodler2019</b><small>@hodler2019</small></div></div>
+        <p>when my card is blocked in madagascar, i don't sit and negotiate with the bank. i send bitcoin to redotpay, and i pay. some days the problem is mobile money. then i wait.</p>
       </article>
       <article class="note">
-        <div class="note-head"><img src="assets/mascotte_avatar.jpg" alt="" width="36" height="36" loading="lazy" decoding="async"><div><b>hodler2019</b><small>@hodler2019</small></div></div>
-        <p>buy a little. don't check the price. stay calm.<br>that's how i've been getting slightly less poor since 2019.</p>
+        <div class="note-head"><img src="assets/mascotte_avatar.jpg" alt="" width="34" height="34" loading="lazy" decoding="async"><div><b>hodler2019</b><small>@hodler2019</small></div></div>
+        <p>buy a little. don't check the price. stay calm. that's how i've been getting slightly less poor since 2019.</p>
       </article>
     </div>
     <div class="notes-foot">
-      <a class="btn btn-ghost" href="https://x.com/Hodler2019" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.9 2H22l-7.2 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.7-8.8L1.5 2h6.8l4.7 6.2L18.9 2zm-1.2 18h1.7L7.1 3.9H5.3L17.7 20z"/></svg>follow @hodler2019 on x <span aria-hidden="true">↗</span></a>
+      <a class="btn btn-ghost" href="https://x.com/Hodler2019" target="_blank" rel="noopener">follow @hodler2019 on x</a>
     </div>
   </div>
 </section>
-<section id="articles" class="alt">
+
+<section class="section" id="faq">
   <div class="wrap">
     <div class="section-head">
-      <div class="label">articles</div>
-      <h2>articles, from x<em>.</em></h2>
-      <p class="lead">the long stories i wrote on x, in full.</p>
+      <p class="kicker">faq</p>
+      <h2>the questions people actually ask<em>.</em></h2>
     </div>
-    <details class="proof articles-fold" id="articles-fold">
-    <summary>show my articles</summary>
-    <div class="articles">
-      <article class="acard">
-        <a class="acard-cover" href="articles/i-felt-rich-at-the-2021-top.html" tabindex="-1" aria-hidden="true"><img src="assets/articles/HZ-GcGGXQAAxolD.jpg" alt="" width="1280" height="512" loading="lazy" decoding="async"></a>
-        <div class="acard-body">
-          <time datetime="2026-12-20">20 dec 2026</time>
-          <h3><a href="articles/i-felt-rich-at-the-2021-top.html">I Felt Rich at the 2021 Top. 4 Rules That Kept Me in Bitcoin.</a></h3>
-          <p>In late 2021, sitting in Madagascar, I looked at my portfolio and quietly believed I had already made it.</p>
-          <a class="acard-more" href="articles/i-felt-rich-at-the-2021-top.html">read the article <span aria-hidden="true">→</span></a>
-        </div>
-      </article>
-      <article class="acard">
-        <a class="acard-cover" href="articles/i-stopped-watching-the-bitcoin-chart.html" tabindex="-1" aria-hidden="true"><img src="assets/articles/HZaKz2rWoAAzmu4.jpg" alt="" width="1280" height="512" loading="lazy" decoding="async"></a>
-        <div class="acard-body">
-          <time datetime="2026-12-13">13 dec 2026</time>
-          <h3><a href="articles/i-stopped-watching-the-bitcoin-chart.html">I Stopped Watching the Bitcoin Chart and Went Back to Real Work and Spot Bitcoin</a></h3>
-          <p>In April 2026, I made a mistake that took seconds to set up and will take years to pay off.</p>
-          <a class="acard-more" href="articles/i-stopped-watching-the-bitcoin-chart.html">read the article <span aria-hidden="true">→</span></a>
-        </div>
-      </article>
-      <article class="acard">
-        <a class="acard-cover" href="articles/bitcoin-keeps-its-own-time.html" tabindex="-1" aria-hidden="true"><img src="assets/articles/HY2qzZKXAAEiBPZ.jpg" alt="" width="1280" height="512" loading="lazy" decoding="async"></a>
-        <div class="acard-body">
-          <time datetime="2026-12-06">06 dec 2026</time>
-          <h3><a href="articles/bitcoin-keeps-its-own-time.html">Bitcoin Keeps Its Own Time</a></h3>
-          <p>I found Bitcoin in 2019.</p>
-          <a class="acard-more" href="articles/bitcoin-keeps-its-own-time.html">read the article <span aria-hidden="true">→</span></a>
-        </div>
-      </article>
-      <article class="acard">
-        <a class="acard-cover" href="articles/seven-years-one-simple-rule.html" tabindex="-1" aria-hidden="true"><img src="assets/articles/HYSeCuvWQAABuvi.jpg" alt="" width="1280" height="512" loading="lazy" decoding="async"></a>
-        <div class="acard-body">
-          <time datetime="2026-11-29">29 nov 2026</time>
-          <h3><a href="articles/seven-years-one-simple-rule.html">Seven Years, One Simple Rule: My Bitcoin Road From Madagascar</a></h3>
-          <p>I found Bitcoin in 2019.</p>
-          <a class="acard-more" href="articles/seven-years-one-simple-rule.html">read the article <span aria-hidden="true">→</span></a>
-        </div>
-      </article>
-      <article class="acard">
-        <a class="acard-cover" href="articles/less-than-300-a-month-every-month.html" tabindex="-1" aria-hidden="true"><img src="assets/articles/HXourcBXgAAlO2b.jpg" alt="" width="1280" height="512" loading="lazy" decoding="async"></a>
-        <div class="acard-body">
-          <time datetime="2026-11-21">21 nov 2026</time>
-          <h3><a href="articles/less-than-300-a-month-every-month.html">Less Than $300 a Month, Every Month: My Bitcoin Story From Madagascar</a></h3>
-          <p>Most people who talk about Bitcoin online have never had to buy it on less than $300 a month.</p>
-          <a class="acard-more" href="articles/less-than-300-a-month-every-month.html">read the article <span aria-hidden="true">→</span></a>
-        </div>
-      </article>
-    </div>
-    </details>
-  </div>
-</section>
-<section id="ai">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="label"><b>05</b> ai</div>
-      <h2>ai, in my bitcoin life<em>.</em></h2>
-      <p class="lead">how creating on my ai agent helps me wait, and how my bitcoin bots help me stay calm.</p>
-    </div>
-    <div class="index">
-      <div class="item"><span class="n">01</span><div><h3>when mobile money is cut</h3><p>when a cut lasts the whole day, i create things on my ai agent, or i go to the sea. i'm passionate about tech.</p></div></div>
-      <div class="item"><span class="n">02</span><div><h3>bitcoin trading bots</h3><p>i create bitcoin trading bots, to test my discipline and to read the market better.</p></div></div>
-      <div class="item"><span class="n">03</span><div><h3>when the bot helps</h3><p>a bot has already helped me not go too fast. then i let the bot manage everything, and i close my screen. my bot is pure command line, and it buys spot without me clicking.</p></div></div>
+    <div class="faq">
+      <details>
+        <summary>how do you buy bitcoin in madagascar?</summary>
+        <p>cash goes into mobile money. then a local platform, or p2p. ariary becomes usdt. usdt goes to an exchange, to buy bitcoin. bitcoin goes to my own wallet. it is not two taps in a bank app. the full path is on the madagascar page.</p>
+      </details>
+      <details>
+        <summary>starlink on the roof. how do you pay for it?</summary>
+        <p>local cards get blocked on ordinary global bills. when that happens, i send bitcoin to redotpay and pay. starlink has been paid this way. the dish is on the roof. some people on x still find that hard to believe.</p>
+      </details>
+      <details>
+        <summary>what are redotpay, reynard pay and mvx trade?</summary>
+        <p>redotpay is the card i use when the bank card is blocked. reynard pay and mvx trade are local ramps where ariary can become crypto, and crypto can become ariary. screenshots and download links are on the madagascar page. none of this is a paid pitch.</p>
+      </details>
+      <details>
+        <summary>do you use leverage, or sell courses and signals?</summary>
+        <p>no. after a margin call i went back to spot only. i do not sell courses, signals, or a paid group. this site is personal notes, not financial advice.</p>
+      </details>
     </div>
   </div>
 </section>
@@ -306,53 +201,17 @@
 <footer>
   <div class="wrap">
     <div class="foot">
-      <a class="brand" href="#top"><img src="assets/mascotte_avatar.jpg" alt="" width="32" height="32" loading="lazy" decoding="async"><span>hodler2019</span></a>
-      <div class="foot-tags">bitcoin · real life · no hype</div>
-      <div class="foot-right"><a class="x-link" href="https://x.com/Hodler2019" target="_blank" rel="noopener">@hodler2019 <span aria-hidden="true">↗</span></a> · madagascar</div>
+      <a class="brand" href="./"><img src="assets/mascotte_avatar.jpg" alt="" width="32" height="32" loading="lazy" decoding="async"><span>hodler2019</span></a>
+      <nav class="foot-nav" aria-label="footer">
+        <a href="madagascar/">madagascar</a>
+        <a href="stack/">stack</a>
+        <a href="articles/">articles</a>
+        <a class="x-link" href="https://x.com/Hodler2019" target="_blank" rel="noopener">@hodler2019 on x</a>
+      </nav>
     </div>
-    <div class="foot-note"><span>personal stories, not financial advice.</span><a href="#articles">articles</a></div>
+    <div class="foot-note"><span>personal stories, not financial advice.</span><span>madagascar</span></div>
   </div>
 </footer>
-<script>
-(function(){
-  var links=[].slice.call(document.querySelectorAll('.nav a[href^="#"]'));
-  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
-  if(!('IntersectionObserver' in window)) return;
-  var visible={};
-  function update(){
-    var hero=document.getElementById('top');
-    var inHero=hero && hero.getBoundingClientRect().bottom>window.innerHeight*0.5;
-    var current=null;
-    secs.forEach(function(s,i){ if(s && visible[i]) current=i; });
-    links.forEach(function(a,i){ if(!inHero && i===current) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current'); });
-  }
-  var io=new IntersectionObserver(function(es){
-    es.forEach(function(e){ var i=secs.indexOf(e.target); if(i>-1) visible[i]=e.isIntersecting; });
-    update();
-  },{rootMargin:'-40% 0px -55% 0px'});
-  secs.forEach(function(s){ if(s) io.observe(s); });
-  window.addEventListener('scroll',update,{passive:true});
-})();
-</script>
-<script>
-if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}})});
-document.querySelectorAll('.item,.habit,.note,.steps li,.ramps figure,.buys figure').forEach(function(el){el.classList.add('reveal');o.observe(el)})}
-</script>
-<script>
-(function(){
-  var d=document.getElementById('articles-fold');
-  if(!d) return;
-  var s=d.querySelector('summary');
-  function label(){ s.textContent = d.open ? 'hide my articles' : 'show my articles'; }
-  d.addEventListener('toggle', label);
-  function fromHash(){ if(location.hash==='#articles'){ d.open=true; label(); } }
-  fromHash();
-  window.addEventListener('hashchange', fromHash);
-  document.querySelectorAll('a[href="#articles"]').forEach(function(a){
-    a.addEventListener('click', function(){ d.open=true; label(); });
-  });
-  label();
-})();
-</script>
+<script src="site.js"></script>
 </body>
 </html>
